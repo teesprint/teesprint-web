@@ -105,6 +105,7 @@
       <nav class="hidden md:flex items-center gap-4 lg:gap-6 text-sm lg:text-base text-slate-700" aria-label="Navigasi halaman">
         <a href="#layanan" class="whitespace-nowrap hover:text-brand-600">Layanan</a>
         <a href="#portofolio" class="whitespace-nowrap hover:text-brand-600">Portofolio</a>
+        <a href="#kalkulator-harga" class="whitespace-nowrap hover:text-brand-600">Hitung Harga</a>
         <a href="#penawaran-b2b" class="whitespace-nowrap hover:text-brand-600">Penawaran B2B</a>
         <a href="#cara-pesan" class="whitespace-nowrap hover:text-brand-600">Cara Pesan</a>
         <a href="#lokasi" class="whitespace-nowrap hover:text-brand-600">Lokasi &amp; Jam</a>
@@ -133,6 +134,10 @@
                class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-wa px-6 py-4 text-lg font-semibold text-white hover:bg-wa-dark min-h-[52px]">
               <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
               Tanya &amp; Pesan via WA
+            </a>
+            <a href="#kalkulator-harga"
+               class="inline-flex items-center justify-center whitespace-nowrap rounded-lg border border-brand-700 bg-white px-6 py-4 text-lg font-semibold text-brand-900 hover:bg-brand-50 min-h-[52px]">
+              Hitung Harga
             </a>
             <a href="#penawaran-b2b"
                class="inline-flex items-center justify-center whitespace-nowrap rounded-lg border border-brand-700 bg-white px-6 py-4 text-lg font-semibold text-brand-900 hover:bg-brand-50 min-h-[52px]">
@@ -259,6 +264,264 @@
           <figure class="rounded-xl border border-slate-200 bg-white overflow-hidden">
             <img src="data:image/webp;base64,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" alt="Karyawan mengoperasikan mesin cetak" width="480" height="640" loading="lazy" decoding="async" class="photo">
           </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- KALKULATOR HARGA -->
+    <section id="kalkulator-harga" class="scroll-mt-6 bg-slate-50 py-16 md:py-24">
+      <div class="mx-auto max-w-6xl px-5">
+        <div class="max-w-3xl">
+          <p class="text-base font-semibold uppercase tracking-wide text-brand-700">Estimasi Harga</p>
+          <h2 class="mt-3 text-2xl sm:text-3xl font-bold tracking-tight text-brand-900">Kalkulator Estimasi Harga Resmi</h2>
+          <p class="mt-4 text-lg text-slate-700">Pilih produk, jumlah, dan opsi yang sesuai. Estimasi langsung diperbarui di perangkat Anda, lalu bisa dikirim ke WhatsApp Teesprint.</p>
+          <p class="mt-3 text-base text-slate-600">Estimasi mengacu pricelist resmi Teesprint Juni 2026 (ukuran S–XL). Harga final dikonfirmasi admin setelah cek desain dan tambahan ukuran XXL ke atas.</p>
+        </div>
+
+        <div class="mt-10 grid gap-6 lg:grid-cols-5 lg:items-start">
+          <form id="form-kalkulator-harga" class="lg:col-span-3 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm" novalidate>
+            <div>
+              <label for="kh-produk" class="block text-base font-medium text-brand-900">Jenis produk</label>
+              <select id="kh-produk" name="produk"
+                      class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                <option value="dtf">Kaos Combed + Sablon DTF (satuan / custom)</option>
+                <option value="plastisol">Sablon Plastisol (minimal 24 pcs)</option>
+                <option value="jersey-atasan">Jersey Atasan (Dryfit Premium)</option>
+                <option value="jersey-setelan">Jersey Setelan (Baju + Celana)</option>
+                <option value="jersey-baseball">Jersey Baseball (Milano / Brazil)</option>
+                <option value="polo">Polo Shirt (Lacos CVC Premium)</option>
+                <option value="kemeja">Kemeja PDH American Drill (minimal 12 pcs)</option>
+                <option value="polos">Kaos Polos (Combed 30s / 24s)</option>
+              </select>
+            </div>
+
+            <div class="mt-5">
+              <label for="kh-jumlah" class="block text-base font-medium text-brand-900">Jumlah (pcs)</label>
+              <input id="kh-jumlah" name="jumlah" type="number" min="1" step="1" value="1" inputmode="numeric"
+                     class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100"
+                     aria-describedby="kh-jumlah-note">
+              <p id="kh-jumlah-note" class="mt-2 hidden text-base text-red-700" role="alert"></p>
+            </div>
+
+            <div id="kh-opsi-dtf" class="kh-opsi mt-5 space-y-5">
+              <p class="text-base text-slate-600">Rentang resmi sablon DTF Rp50.000 sampai Rp85.000 per pcs, tergantung area sablon.</p>
+              <div>
+                <label for="kh-dtf-area" class="block text-base font-medium text-brand-900">Area sablon</label>
+                <select id="kh-dtf-area" class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                  <option value="depan-a4">Depan A4, Rp50.000</option>
+                  <option value="depan-a3">Depan A3, Rp65.000</option>
+                  <option value="depan-belakang-a4">Depan + Belakang A4, Rp60.000</option>
+                  <option value="depan-belakang-a3">Depan + Belakang A3, Rp85.000</option>
+                </select>
+              </div>
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="kh-dtf-bahan" class="block text-base font-medium text-brand-900">Bahan</label>
+                  <select id="kh-dtf-bahan" class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                    <option value="30s">Combed 30s</option>
+                    <option value="24s">Combed 24s (+Rp5.000)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="kh-dtf-lengan" class="block text-base font-medium text-brand-900">Lengan</label>
+                  <select id="kh-dtf-lengan" class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                    <option value="pendek">Pendek</option>
+                    <option value="panjang">Panjang (+Rp10.000)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div id="kh-opsi-plastisol" class="kh-opsi mt-5 space-y-5 hidden">
+              <p class="text-base text-slate-600">Harga dasar memakai Combed 30s. Minimal pemesanan 24 pcs.</p>
+              <div>
+                <label for="kh-plastisol-warna" class="block text-base font-medium text-brand-900">Warna sablon</label>
+                <select id="kh-plastisol-warna" class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                  <option value="1">1 warna</option>
+                  <option value="2">2 warna</option>
+                  <option value="3">3 warna</option>
+                  <option value="4">4 warna</option>
+                  <option value="5">5 warna</option>
+                </select>
+              </div>
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="kh-plastisol-bahan" class="block text-base font-medium text-brand-900">Bahan</label>
+                  <select id="kh-plastisol-bahan" class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                    <option value="30s">Combed 30s</option>
+                    <option value="24s">Combed 24s (+Rp5.000)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="kh-plastisol-lengan" class="block text-base font-medium text-brand-900">Lengan</label>
+                  <select id="kh-plastisol-lengan" class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                    <option value="pendek">Pendek</option>
+                    <option value="panjang">Panjang (+Rp10.000)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div id="kh-opsi-jersey-atasan" class="kh-opsi mt-5 space-y-5 hidden">
+              <p class="text-base text-slate-600">Desain di luar katalog Rp20.000 untuk satuan di bawah 6 pcs, gratis mulai 6 pcs.</p>
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="kh-ja-lengan" class="block text-base font-medium text-brand-900">Lengan</label>
+                  <select id="kh-ja-lengan" class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                    <option value="pendek">Pendek</option>
+                    <option value="panjang">Panjang (+Rp15.000)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="kh-ja-kerah" class="block text-base font-medium text-brand-900">Kerah</label>
+                  <select id="kh-ja-kerah" class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                    <option value="standar">Kerah standar</option>
+                    <option value="v-wangki">Kerah V Wangki (+Rp10.000)</option>
+                    <option value="wangki-kancing">Wangki Kancing (+Rp15.000)</option>
+                  </select>
+                </div>
+              </div>
+              <label class="flex items-start gap-3 text-base text-slate-800">
+                <input id="kh-ja-embos" type="checkbox" class="mt-1 h-5 w-5 rounded border-slate-300 text-brand-700">
+                <span>Bahan Dryfit Embos (+Rp15.000)</span>
+              </label>
+              <label class="flex items-start gap-3 text-base text-slate-800">
+                <input id="kh-ja-desain-luar" type="checkbox" class="mt-1 h-5 w-5 rounded border-slate-300 text-brand-700">
+                <span>Desain di luar katalog</span>
+              </label>
+            </div>
+
+            <div id="kh-opsi-jersey-setelan" class="kh-opsi mt-5 space-y-5 hidden">
+              <div>
+                <label for="kh-js-lengan" class="block text-base font-medium text-brand-900">Lengan</label>
+                <select id="kh-js-lengan" class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                  <option value="pendek">Pendek</option>
+                  <option value="panjang">Panjang (+Rp15.000)</option>
+                </select>
+              </div>
+              <label class="flex items-start gap-3 text-base text-slate-800">
+                <input id="kh-js-embos" type="checkbox" class="mt-1 h-5 w-5 rounded border-slate-300 text-brand-700">
+                <span>Dryfit Embos Setelan (+Rp25.000)</span>
+              </label>
+              <label class="flex items-start gap-3 text-base text-slate-800">
+                <input id="kh-js-boxy" type="checkbox" class="mt-1 h-5 w-5 rounded border-slate-300 text-brand-700">
+                <span>Cuttingan Boxy/Oversize (+Rp15.000)</span>
+              </label>
+            </div>
+
+            <div id="kh-opsi-jersey-baseball" class="kh-opsi mt-5 space-y-5 hidden">
+              <div>
+                <label for="kh-jb-bahan" class="block text-base font-medium text-brand-900">Bahan</label>
+                <select id="kh-jb-bahan" class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                  <option value="milano">Milano / Brazil</option>
+                  <option value="lotto24">Lotto 24s (+Rp20.000)</option>
+                  <option value="lotto20">Lotto 20s (+Rp30.000)</option>
+                </select>
+              </div>
+              <label class="flex items-start gap-3 text-base text-slate-800">
+                <input id="kh-jb-embos" type="checkbox" class="mt-1 h-5 w-5 rounded border-slate-300 text-brand-700">
+                <span>Dryfit Embos (+Rp15.000)</span>
+              </label>
+            </div>
+
+            <div id="kh-opsi-polo" class="kh-opsi mt-5 space-y-5 hidden">
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="kh-polo-jenis" class="block text-base font-medium text-brand-900">Jenis aplikasi</label>
+                  <select id="kh-polo-jenis" class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                    <option value="sablon">Sablon (mulai 1 pcs)</option>
+                    <option value="bordir">Bordir (minimal 12 pcs)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="kh-polo-titik" class="block text-base font-medium text-brand-900">Jumlah titik</label>
+                  <select id="kh-polo-titik" class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                    <option value="1">1 titik</option>
+                    <option value="2">2 titik</option>
+                    <option value="3">3 titik</option>
+                    <option value="4">4 titik</option>
+                    <option value="5">5 titik</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div id="kh-opsi-kemeja" class="kh-opsi mt-5 space-y-5 hidden">
+              <p class="text-base text-slate-600">Minimal 12 pcs. Harga sudah termasuk 3 titik bordir.</p>
+              <div>
+                <label for="kh-kemeja-lengan" class="block text-base font-medium text-brand-900">Lengan</label>
+                <select id="kh-kemeja-lengan" class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                  <option value="pendek">Pendek</option>
+                  <option value="panjang">Panjang</option>
+                </select>
+              </div>
+              <div>
+                <label for="kh-kemeja-titik" class="block text-base font-medium text-brand-900">Tambahan titik bordir (0–5)</label>
+                <input id="kh-kemeja-titik" type="number" min="0" max="5" step="1" value="0" inputmode="numeric"
+                       class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                <p class="mt-2 text-base text-slate-600">Setiap titik tambahan Rp5.000.</p>
+              </div>
+              <label class="flex items-start gap-3 text-base text-slate-800">
+                <input id="kh-kemeja-strip" type="checkbox" class="mt-1 h-5 w-5 rounded border-slate-300 text-brand-700">
+                <span>Strip Reflektif (+Rp10.000)</span>
+              </label>
+            </div>
+
+            <div id="kh-opsi-polos" class="kh-opsi mt-5 space-y-5 hidden">
+              <p class="text-base text-slate-600">Harga ecer berlaku di bawah 12 pcs. Mulai 12 pcs memakai harga grosir atau lusinan.</p>
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div>
+                  <label for="kh-polos-bahan" class="block text-base font-medium text-brand-900">Bahan</label>
+                  <select id="kh-polos-bahan" class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                    <option value="30s">Combed 30s</option>
+                    <option value="24s">Combed 24s</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="kh-polos-lengan" class="block text-base font-medium text-brand-900">Lengan</label>
+                  <select id="kh-polos-lengan" class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+                    <option value="pendek">Pendek</option>
+                    <option value="panjang">Panjang</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </form>
+
+          <aside class="lg:col-span-2 lg:sticky lg:top-6 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm" aria-live="polite">
+            <p class="text-base font-semibold uppercase tracking-wide text-brand-700">Hasil Estimasi</p>
+            <p id="kh-produk-label" class="mt-3 text-lg font-semibold text-brand-900">Kaos Combed + Sablon DTF (satuan / custom)</p>
+            <dl class="mt-5 space-y-4">
+              <div>
+                <dt class="text-base text-slate-500">Harga per pcs</dt>
+                <dd id="kh-harga-pcs" class="mt-1 text-2xl font-bold text-brand-900">Rp50.000</dd>
+              </div>
+              <div>
+                <dt class="text-base text-slate-500">Tier aktif</dt>
+                <dd id="kh-tier" class="mt-1 text-lg font-semibold text-brand-900">Harga satuan / custom</dd>
+              </div>
+              <div>
+                <dt class="text-base text-slate-500">Estimasi total</dt>
+                <dd id="kh-total" class="mt-1 text-2xl font-bold text-brand-900">Rp50.000</dd>
+              </div>
+            </dl>
+            <div class="mt-5 rounded-2xl border border-slate-200 bg-brand-50 p-4">
+              <p class="text-base font-semibold text-brand-900">Rincian</p>
+              <ul id="kh-breakdown" class="mt-3 space-y-2 text-base text-slate-700"></ul>
+            </div>
+            <p class="mt-4 text-base text-slate-600">Estimasi mengacu pricelist resmi Teesprint Juni 2026 (ukuran S–XL). Harga final dikonfirmasi admin setelah cek desain dan tambahan ukuran XXL ke atas.</p>
+            <div class="mt-6 flex flex-col gap-3">
+              <a id="kh-kirim-wa" href="https://wa.me/6281586775147" target="_blank" rel="noopener"
+                 class="inline-flex w-full items-center justify-center rounded-lg bg-wa px-5 py-3.5 text-base font-semibold text-white hover:bg-wa-dark min-h-[52px]">
+                Kirim Estimasi ke WhatsApp
+              </a>
+              <button type="button" id="kh-salin"
+                      class="inline-flex w-full items-center justify-center rounded-lg border border-slate-300 bg-white px-5 py-3.5 text-base font-semibold text-brand-900 hover:bg-slate-50 min-h-[48px]">
+                Salin Rincian
+              </button>
+            </div>
+            <p id="kh-salin-status" class="mt-3 hidden text-base text-brand-700"></p>
+          </aside>
         </div>
       </div>
     </section>
@@ -456,8 +719,8 @@
             <span class="text-slate-400 group-open:rotate-180 transition-transform" aria-hidden="true">▾</span>
           </summary>
           <div class="mt-4 max-w-3xl space-y-3 text-base leading-relaxed text-slate-300">
-            <p>Halaman ini adalah halaman informasi profil bisnis Teesprint - Vendor Kaos &amp; Jersey Custom. Formulir penawaran B2B di halaman ini hanya menyusun pesan WhatsApp di perangkat Anda. Data formulir tidak dikirim ke server Teesprint.</p>
-            <p>Jika Anda menekan tombol WhatsApp atau mengirim formulir penawaran B2B, Anda akan diarahkan ke aplikasi atau situs WhatsApp. Percakapan, nomor telepon, dan informasi yang Anda kirimkan melalui WhatsApp diproses sesuai kebijakan privasi WhatsApp, dan digunakan oleh Teesprint hanya untuk menanggapi pertanyaan serta keperluan pemesanan Anda.</p>
+            <p>Halaman ini adalah halaman informasi profil bisnis Teesprint - Vendor Kaos &amp; Jersey Custom. Kalkulator estimasi harga dan formulir penawaran B2B di halaman ini hanya menyusun pesan WhatsApp di perangkat Anda. Data tersebut tidak dikirim ke server Teesprint.</p>
+            <p>Jika Anda menekan tombol WhatsApp, mengirim estimasi harga, atau mengirim formulir penawaran B2B, Anda akan diarahkan ke aplikasi atau situs WhatsApp. Percakapan, nomor telepon, dan informasi yang Anda kirimkan melalui WhatsApp diproses sesuai kebijakan privasi WhatsApp, dan digunakan oleh Teesprint hanya untuk menanggapi pertanyaan serta keperluan pemesanan Anda.</p>
             <p>Halaman ini tidak memasang kode pelacak iklan. Tampilan halaman memuat pustaka Tailwind CSS dari layanan CDN pihak ketiga, yang secara teknis dapat menerima informasi koneksi seperti alamat IP saat halaman dimuat.</p>
             <p>Untuk pertanyaan mengenai data Anda, hubungi kami melalui WhatsApp 0815-8677-5147.</p>
           </div>
@@ -649,6 +912,375 @@
           done(ok);
         }
       });
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var form = document.getElementById('form-kalkulator-harga');
+      if (!form) return;
+
+      var WA_NUMBER = '6281586775147';
+      var produkEl = document.getElementById('kh-produk');
+      var jumlahEl = document.getElementById('kh-jumlah');
+      var jumlahNote = document.getElementById('kh-jumlah-note');
+      var hargaPcsEl = document.getElementById('kh-harga-pcs');
+      var tierEl = document.getElementById('kh-tier');
+      var totalEl = document.getElementById('kh-total');
+      var breakdownEl = document.getElementById('kh-breakdown');
+      var produkLabelEl = document.getElementById('kh-produk-label');
+      var kirimWa = document.getElementById('kh-kirim-wa');
+      var salinBtn = document.getElementById('kh-salin');
+      var salinStatus = document.getElementById('kh-salin-status');
+      var lastMessage = '';
+
+      var PRODUK_LABEL = {
+        dtf: 'Kaos Combed + Sablon DTF (satuan / custom)',
+        plastisol: 'Sablon Plastisol',
+        'jersey-atasan': 'Jersey Atasan (Dryfit Premium)',
+        'jersey-setelan': 'Jersey Setelan (Baju + Celana)',
+        'jersey-baseball': 'Jersey Baseball (Milano / Brazil)',
+        polo: 'Polo Shirt (Lacos CVC Premium)',
+        kemeja: 'Kemeja PDH American Drill',
+        polos: 'Kaos Polos (Combed 30s / 24s)'
+      };
+
+      function $(id) { return document.getElementById(id); }
+      function val(id) { return ($(id).value || '').trim(); }
+      function checked(id) { return !!$(id).checked; }
+
+      function formatRp(n) {
+        return 'Rp' + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+      }
+
+      function parseQty() {
+        var raw = (jumlahEl.value || '').trim();
+        var n = Number(raw);
+        if (!raw || !isFinite(n) || Math.floor(n) !== n) return null;
+        return n;
+      }
+
+      function minQtyFor(produk) {
+        if (produk === 'plastisol') return 24;
+        if (produk === 'kemeja') return 12;
+        if (produk === 'polo' && val('kh-polo-jenis') === 'bordir') return 12;
+        return 1;
+      }
+
+      function showPanels(produk) {
+        var panels = form.querySelectorAll('.kh-opsi');
+        for (var i = 0; i < panels.length; i++) {
+          panels[i].classList.add('hidden');
+        }
+        var active = document.getElementById('kh-opsi-' + produk);
+        if (active) active.classList.remove('hidden');
+      }
+
+      function setJumlahNote(message) {
+        if (message) {
+          jumlahNote.textContent = message;
+          jumlahNote.classList.remove('hidden');
+          jumlahEl.classList.add('border-red-500');
+        } else {
+          jumlahNote.textContent = '';
+          jumlahNote.classList.add('hidden');
+          jumlahEl.classList.remove('border-red-500');
+        }
+      }
+
+      function tierFromRanges(qty, ranges) {
+        for (var i = 0; i < ranges.length; i++) {
+          var t = ranges[i];
+          if (qty >= t.min && (t.max == null || qty <= t.max)) return t;
+        }
+        return ranges[ranges.length - 1];
+      }
+
+      function addLine(lines, label, amount, always) {
+        if (!always && !amount) return;
+        lines.push({ label: label, amount: amount });
+      }
+
+      function hitung() {
+        var produk = produkEl.value;
+        var minQty = minQtyFor(produk);
+        jumlahEl.min = String(minQty);
+        showPanels(produk);
+
+        var qty = parseQty();
+        var note = '';
+        if (qty == null || qty < 1) {
+          note = 'Masukkan jumlah pcs yang valid.';
+          qty = minQty;
+        } else if (qty < minQty) {
+          note = 'Minimal pemesanan ' + minQty + ' pcs untuk produk ini. Estimasi dihitung memakai ' + minQty + ' pcs.';
+          qty = minQty;
+        }
+        setJumlahNote(note);
+
+        var extraTitik = Number(val('kh-kemeja-titik') || '0');
+        if (!isFinite(extraTitik) || extraTitik < 0) extraTitik = 0;
+        if (extraTitik > 5) extraTitik = 5;
+        extraTitik = Math.floor(extraTitik);
+
+        var base = 0;
+        var tierLabel = '';
+        var lines = [];
+        var optionLines = [];
+
+        if (produk === 'dtf') {
+          var areaMap = {
+            'depan-a4': { harga: 50000, label: 'Depan A4' },
+            'depan-a3': { harga: 65000, label: 'Depan A3' },
+            'depan-belakang-a4': { harga: 60000, label: 'Depan + Belakang A4' },
+            'depan-belakang-a3': { harga: 85000, label: 'Depan + Belakang A3' }
+          };
+          var area = areaMap[val('kh-dtf-area')] || areaMap['depan-a4'];
+          base = area.harga;
+          tierLabel = 'Harga satuan / custom';
+          addLine(lines, 'Harga dasar ' + area.label, base, true);
+          if (val('kh-dtf-bahan') === '24s') addLine(lines, 'Combed 24s', 5000);
+          if (val('kh-dtf-lengan') === 'panjang') addLine(lines, 'Lengan panjang', 10000);
+          optionLines.push('Area sablon: ' + area.label);
+          optionLines.push('Bahan: ' + (val('kh-dtf-bahan') === '24s' ? 'Combed 24s' : 'Combed 30s'));
+          optionLines.push('Lengan: ' + (val('kh-dtf-lengan') === 'panjang' ? 'Panjang' : 'Pendek'));
+        } else if (produk === 'plastisol') {
+          var warna = Number(val('kh-plastisol-warna') || '1');
+          var plastisolTiers = [
+            { min: 24, max: 35, label: 'Tier 24–35 pcs', harga: [63000, 66000, 69000, 72000, 75000] },
+            { min: 36, max: 50, label: 'Tier 36–50 pcs', harga: [61000, 64000, 67000, 70000, 73000] },
+            { min: 51, max: 100, label: 'Tier 51–100 pcs', harga: [59000, 62000, 65000, 68000, 71000] },
+            { min: 101, max: 250, label: 'Tier 101–250 pcs', harga: [56000, 59000, 62000, 64000, 67000] },
+            { min: 251, max: 500, label: 'Tier 251–500 pcs', harga: [54000, 57000, 60000, 63000, 66000] },
+            { min: 501, max: 700, label: 'Tier 501–700 pcs', harga: [52000, 55000, 58000, 61000, 64000] },
+            { min: 701, max: null, label: 'Tier 701+ pcs', harga: [50000, 53000, 56000, 59000, 62000] }
+          ];
+          var pt = tierFromRanges(qty, plastisolTiers);
+          base = pt.harga[warna - 1];
+          tierLabel = pt.label;
+          addLine(lines, 'Harga dasar Combed 30s, ' + warna + ' warna', base, true);
+          if (val('kh-plastisol-bahan') === '24s') addLine(lines, 'Combed 24s', 5000);
+          if (val('kh-plastisol-lengan') === 'panjang') addLine(lines, 'Lengan panjang', 10000);
+          optionLines.push('Warna sablon: ' + warna);
+          optionLines.push('Bahan: ' + (val('kh-plastisol-bahan') === '24s' ? 'Combed 24s' : 'Combed 30s'));
+          optionLines.push('Lengan: ' + (val('kh-plastisol-lengan') === 'panjang' ? 'Panjang' : 'Pendek'));
+        } else if (produk === 'jersey-atasan') {
+          var jaTiers = [
+            { min: 1, max: 5, label: 'Tier 1–5 pcs', harga: 90000 },
+            { min: 6, max: 11, label: 'Tier 6–11 pcs', harga: 80000 },
+            { min: 12, max: 23, label: 'Tier 12–23 pcs', harga: 75000 },
+            { min: 24, max: 49, label: 'Tier 24–49 pcs', harga: 70000 },
+            { min: 50, max: 99, label: 'Tier 50–99 pcs', harga: 65000 },
+            { min: 100, max: null, label: 'Tier 100+ pcs', harga: 60000 }
+          ];
+          var jat = tierFromRanges(qty, jaTiers);
+          base = jat.harga;
+          tierLabel = jat.label;
+          addLine(lines, 'Harga dasar Dryfit Premium', base, true);
+          if (val('kh-ja-lengan') === 'panjang') addLine(lines, 'Lengan panjang', 15000);
+          if (val('kh-ja-kerah') === 'v-wangki') addLine(lines, 'Kerah V Wangki', 10000);
+          if (val('kh-ja-kerah') === 'wangki-kancing') addLine(lines, 'Wangki Kancing', 15000);
+          if (checked('kh-ja-embos')) addLine(lines, 'Bahan Dryfit Embos', 15000);
+          if (checked('kh-ja-desain-luar')) {
+            if (qty < 6) addLine(lines, 'Desain di luar katalog', 20000);
+            else addLine(lines, 'Desain di luar katalog (gratis mulai 6 pcs)', 0, true);
+          }
+          optionLines.push('Lengan: ' + (val('kh-ja-lengan') === 'panjang' ? 'Panjang' : 'Pendek'));
+          optionLines.push('Kerah: ' + $('kh-ja-kerah').options[$('kh-ja-kerah').selectedIndex].text);
+          optionLines.push('Dryfit Embos: ' + (checked('kh-ja-embos') ? 'Ya' : 'Tidak'));
+          optionLines.push('Desain di luar katalog: ' + (checked('kh-ja-desain-luar') ? 'Ya' : 'Tidak'));
+        } else if (produk === 'jersey-setelan') {
+          var jsTiers = [
+            { min: 1, max: 5, label: 'Tier 1–5 pcs', harga: 160000 },
+            { min: 6, max: 11, label: 'Tier 6–11 pcs', harga: 140000 },
+            { min: 12, max: 23, label: 'Tier 12–23 pcs', harga: 130000 },
+            { min: 24, max: 49, label: 'Tier 24–49 pcs', harga: 120000 },
+            { min: 50, max: 99, label: 'Tier 50–99 pcs', harga: 110000 },
+            { min: 100, max: null, label: 'Tier 100+ pcs', harga: 100000 }
+          ];
+          var jst = tierFromRanges(qty, jsTiers);
+          base = jst.harga;
+          tierLabel = jst.label;
+          addLine(lines, 'Harga dasar setelan', base, true);
+          if (val('kh-js-lengan') === 'panjang') addLine(lines, 'Lengan panjang', 15000);
+          if (checked('kh-js-embos')) addLine(lines, 'Dryfit Embos Setelan', 25000);
+          if (checked('kh-js-boxy')) addLine(lines, 'Cuttingan Boxy/Oversize', 15000);
+          optionLines.push('Lengan: ' + (val('kh-js-lengan') === 'panjang' ? 'Panjang' : 'Pendek'));
+          optionLines.push('Dryfit Embos Setelan: ' + (checked('kh-js-embos') ? 'Ya' : 'Tidak'));
+          optionLines.push('Cuttingan Boxy/Oversize: ' + (checked('kh-js-boxy') ? 'Ya' : 'Tidak'));
+        } else if (produk === 'jersey-baseball') {
+          var jbTiers = [
+            { min: 1, max: 5, label: 'Tier 1–5 pcs', harga: 120000 },
+            { min: 6, max: 11, label: 'Tier 6–11 pcs', harga: 100000 },
+            { min: 12, max: 23, label: 'Tier 12–23 pcs', harga: 95000 },
+            { min: 24, max: 99, label: 'Tier 24–99 pcs', harga: 90000 },
+            { min: 100, max: null, label: 'Tier 100+ pcs', harga: 85000 }
+          ];
+          var jbt = tierFromRanges(qty, jbTiers);
+          base = jbt.harga;
+          tierLabel = jbt.label;
+          addLine(lines, 'Harga dasar Milano / Brazil', base, true);
+          if (val('kh-jb-bahan') === 'lotto24') addLine(lines, 'Bahan Lotto 24s', 20000);
+          if (val('kh-jb-bahan') === 'lotto20') addLine(lines, 'Bahan Lotto 20s', 30000);
+          if (checked('kh-jb-embos')) addLine(lines, 'Dryfit Embos', 15000);
+          optionLines.push('Bahan: ' + $('kh-jb-bahan').options[$('kh-jb-bahan').selectedIndex].text);
+          optionLines.push('Dryfit Embos: ' + (checked('kh-jb-embos') ? 'Ya' : 'Tidak'));
+        } else if (produk === 'polo') {
+          var titik = Number(val('kh-polo-titik') || '1');
+          var jenis = val('kh-polo-jenis');
+          var poloTiers;
+          if (jenis === 'bordir') {
+            poloTiers = [
+              { min: 12, max: 23, label: 'Tier 12–23 pcs', harga: [85000, 90000, 95000, 100000, 105000] },
+              { min: 24, max: null, label: 'Tier 24+ pcs', harga: [80000, 85000, 90000, 95000, 100000] }
+            ];
+          } else {
+            poloTiers = [
+              { min: 1, max: 5, label: 'Tier 1–5 pcs', harga: [85000, 90000, 95000, 100000, 105000] },
+              { min: 6, max: 11, label: 'Tier 6–11 pcs', harga: [80000, 85000, 90000, 95000, 100000] },
+              { min: 12, max: 23, label: 'Tier 12–23 pcs', harga: [75000, 80000, 85000, 90000, 95000] },
+              { min: 24, max: null, label: 'Tier 24+ pcs', harga: [70000, 75000, 80000, 85000, 90000] }
+            ];
+          }
+          var pot = tierFromRanges(qty, poloTiers);
+          base = pot.harga[titik - 1];
+          tierLabel = pot.label;
+          addLine(lines, 'Harga dasar ' + (jenis === 'bordir' ? 'bordir' : 'sablon') + ', ' + titik + ' titik', base, true);
+          optionLines.push('Jenis aplikasi: ' + (jenis === 'bordir' ? 'Bordir' : 'Sablon'));
+          optionLines.push('Jumlah titik: ' + titik);
+        } else if (produk === 'kemeja') {
+          var lenganPanjang = val('kh-kemeja-lengan') === 'panjang';
+          if (qty >= 24) {
+            base = lenganPanjang ? 110000 : 100000;
+            tierLabel = 'Tier 24+ pcs';
+          } else {
+            base = lenganPanjang ? 120000 : 110000;
+            tierLabel = 'Tier 12–23 pcs';
+          }
+          addLine(lines, 'Harga dasar lengan ' + (lenganPanjang ? 'panjang' : 'pendek') + ', termasuk 3 titik bordir', base, true);
+          if (extraTitik > 0) addLine(lines, 'Tambahan ' + extraTitik + ' titik bordir', extraTitik * 5000);
+          if (checked('kh-kemeja-strip')) addLine(lines, 'Strip Reflektif', 10000);
+          optionLines.push('Lengan: ' + (lenganPanjang ? 'Panjang' : 'Pendek'));
+          optionLines.push('Tambahan titik bordir: ' + extraTitik);
+          optionLines.push('Strip Reflektif: ' + (checked('kh-kemeja-strip') ? 'Ya' : 'Tidak'));
+        } else {
+          var bahan = val('kh-polos-bahan');
+          var lengan = val('kh-polos-lengan');
+          var grosir = qty >= 12;
+          var polosHarga = {
+            '30s-pendek': grosir ? 34000 : 40000,
+            '30s-panjang': grosir ? 44000 : 50000,
+            '24s-pendek': grosir ? 39000 : 45000,
+            '24s-panjang': grosir ? 49000 : 55000
+          };
+          base = polosHarga[bahan + '-' + lengan];
+          tierLabel = grosir ? 'Harga grosir 12+ pcs' : 'Harga ecer di bawah 12 pcs';
+          addLine(lines, 'Harga dasar kaos polos', base, true);
+          optionLines.push('Bahan: ' + (bahan === '24s' ? 'Combed 24s' : 'Combed 30s'));
+          optionLines.push('Lengan: ' + (lengan === 'panjang' ? 'Panjang' : 'Pendek'));
+          optionLines.push('Jenis harga: ' + (grosir ? 'Grosir / lusinan' : 'Ecer'));
+        }
+
+        var hargaPcs = base;
+        for (var i = 0; i < lines.length; i++) {
+          if (i === 0) continue;
+          hargaPcs += lines[i].amount;
+        }
+        var total = hargaPcs * qty;
+
+        produkLabelEl.textContent = PRODUK_LABEL[produk] || produk;
+        hargaPcsEl.textContent = formatRp(hargaPcs);
+        tierEl.textContent = tierLabel;
+        totalEl.textContent = formatRp(total);
+
+        breakdownEl.innerHTML = '';
+        lines.forEach(function (line) {
+          var li = document.createElement('li');
+          var prefix = line.amount > 0 && line.label.indexOf('Harga dasar') !== 0 ? '+' : '';
+          li.textContent = line.label + ': ' + prefix + formatRp(line.amount);
+          breakdownEl.appendChild(li);
+        });
+        var qtyLi = document.createElement('li');
+        qtyLi.textContent = 'Jumlah: ' + qty + ' pcs';
+        breakdownEl.appendChild(qtyLi);
+
+        var messageLines = [
+          'Halo Teesprint, saya ingin konfirmasi estimasi harga. [Kode: WEB-HITUNG]',
+          'Produk: ' + (PRODUK_LABEL[produk] || produk)
+        ].concat(optionLines).concat([
+          'Jumlah: ' + qty + ' pcs',
+          'Tier: ' + tierLabel,
+          'Harga per pcs: ' + formatRp(hargaPcs),
+          'Estimasi total: ' + formatRp(total),
+          'Rincian:'
+        ]);
+        lines.forEach(function (line) {
+          var prefix = line.amount > 0 && line.label.indexOf('Harga dasar') !== 0 ? '+' : '';
+          messageLines.push('- ' + line.label + ': ' + prefix + formatRp(line.amount));
+        });
+        lastMessage = messageLines.join('\n');
+        kirimWa.setAttribute('href', 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(lastMessage));
+      }
+
+      function clampJumlah() {
+        var minQty = minQtyFor(produkEl.value);
+        var qty = parseQty();
+        if (qty == null || qty < minQty) {
+          jumlahEl.value = String(minQty);
+        }
+        hitung();
+      }
+
+      produkEl.addEventListener('change', function () {
+        var minQty = minQtyFor(produkEl.value);
+        var qty = parseQty();
+        if (qty == null || qty < minQty) jumlahEl.value = String(minQty);
+        hitung();
+      });
+
+      ['input', 'change'].forEach(function (evt) {
+        form.addEventListener(evt, function (event) {
+          if (event.target === produkEl) return;
+          hitung();
+        });
+      });
+      jumlahEl.addEventListener('blur', clampJumlah);
+      $('kh-kemeja-titik').addEventListener('blur', function () {
+        var n = Number(val('kh-kemeja-titik') || '0');
+        if (!isFinite(n) || n < 0) n = 0;
+        if (n > 5) n = 5;
+        $('kh-kemeja-titik').value = String(Math.floor(n));
+        hitung();
+      });
+
+      kirimWa.addEventListener('click', function () {
+        clampJumlah();
+      });
+
+      salinBtn.addEventListener('click', function () {
+        if (!lastMessage) return;
+        function done(ok) {
+          salinStatus.textContent = ok ? 'Rincian estimasi berhasil disalin.' : 'Gagal menyalin. Silakan salin rincian secara manual.';
+          salinStatus.classList.remove('hidden');
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(lastMessage).then(function () { done(true); }).catch(function () { done(false); });
+        } else {
+          var area = document.createElement('textarea');
+          area.value = lastMessage;
+          area.setAttribute('readonly', '');
+          area.style.position = 'absolute';
+          area.style.left = '-9999px';
+          document.body.appendChild(area);
+          area.select();
+          var ok = false;
+          try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+          document.body.removeChild(area);
+          done(ok);
+        }
+      });
+
+      hitung();
     })();
   </script>
 </body>
