@@ -105,6 +105,7 @@
       <nav class="hidden md:flex items-center gap-8 text-base text-slate-700" aria-label="Navigasi halaman">
         <a href="#layanan" class="hover:text-brand-600">Layanan</a>
         <a href="#portofolio" class="hover:text-brand-600">Portofolio</a>
+        <a href="#penawaran-b2b" class="hover:text-brand-600">Penawaran B2B</a>
         <a href="#cara-pesan" class="hover:text-brand-600">Cara Pesan</a>
         <a href="#lokasi" class="hover:text-brand-600">Lokasi &amp; Jam</a>
       </nav>
@@ -132,6 +133,10 @@
                class="inline-flex items-center justify-center gap-2 rounded-lg bg-wa px-6 py-4 text-lg font-semibold text-white hover:bg-wa-dark min-h-[52px]">
               <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
               Tanya &amp; Pesan via WA
+            </a>
+            <a href="#penawaran-b2b"
+               class="inline-flex items-center justify-center rounded-lg border border-brand-700 bg-white px-6 py-4 text-lg font-semibold text-brand-900 hover:bg-brand-50 min-h-[52px]">
+              Minta Penawaran B2B
             </a>
             <a href="#layanan"
                class="inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-6 py-4 text-lg font-semibold text-brand-900 hover:bg-slate-50 min-h-[52px]">
@@ -258,6 +263,95 @@
       </div>
     </section>
 
+    <!-- PENAWARAN B2B -->
+    <section id="penawaran-b2b" class="bg-brand-50 py-16 md:py-24">
+      <div class="mx-auto max-w-6xl px-5">
+        <div class="max-w-2xl">
+          <p class="text-base font-semibold uppercase tracking-wide text-brand-700">Penawaran Cepat</p>
+          <h2 class="mt-3 text-2xl sm:text-3xl font-bold tracking-tight text-brand-900">Minta Penawaran Cepat B2B &amp; Seragam Pabrik</h2>
+          <p class="mt-4 text-lg text-slate-700">Untuk HRD, purchasing, dan panitia pengadaan di area Cikampek, Karawang, dan sekitarnya. Isi data singkat di bawah, lalu kirim permintaan penawaran langsung ke WhatsApp Teesprint.</p>
+        </div>
+
+        <div class="mt-10 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8 shadow-sm">
+          <form id="form-penawaran-b2b" novalidate>
+            <div class="grid gap-5 md:grid-cols-2">
+              <div>
+                <label for="b2b-nama-pic" class="block text-base font-medium text-brand-900">Nama PIC <span class="text-brand-700" aria-hidden="true">*</span></label>
+                <input id="b2b-nama-pic" name="namaPic" type="text" required autocomplete="name" placeholder="Contoh: Budi Santoso"
+                       class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 placeholder:text-slate-400 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100"
+                       aria-describedby="b2b-error-nama-pic">
+                <p id="b2b-error-nama-pic" class="mt-2 hidden text-base text-red-700" role="alert"></p>
+              </div>
+              <div>
+                <label for="b2b-perusahaan" class="block text-base font-medium text-brand-900">Nama Perusahaan / Pabrik / Komunitas <span class="text-brand-700" aria-hidden="true">*</span></label>
+                <input id="b2b-perusahaan" name="perusahaan" type="text" required autocomplete="organization" placeholder="Contoh: PT Maju Jaya Karawang"
+                       class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 placeholder:text-slate-400 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100"
+                       aria-describedby="b2b-error-perusahaan">
+                <p id="b2b-error-perusahaan" class="mt-2 hidden text-base text-red-700" role="alert"></p>
+              </div>
+              <div>
+                <label for="b2b-jenis-produk" class="block text-base font-medium text-brand-900">Jenis Produk <span class="text-brand-700" aria-hidden="true">*</span></label>
+                <select id="b2b-jenis-produk" name="jenisProduk" required
+                        class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100"
+                        aria-describedby="b2b-error-jenis-produk">
+                  <option value="">Pilih jenis produk</option>
+                  <option value="Seragam Kerja / Kaos Karyawan">Seragam Kerja / Kaos Karyawan</option>
+                  <option value="Kaos Polo / Berkerah">Kaos Polo / Berkerah</option>
+                  <option value="Jersey Custom Fullprint">Jersey Custom Fullprint</option>
+                  <option value="Kaos Event / Komunitas">Kaos Event / Komunitas</option>
+                  <option value="Sablon Satuan / Lusinan">Sablon Satuan / Lusinan</option>
+                  <option value="Lainnya">Lainnya</option>
+                </select>
+                <p id="b2b-error-jenis-produk" class="mt-2 hidden text-base text-red-700" role="alert"></p>
+              </div>
+              <div>
+                <label for="b2b-jumlah" class="block text-base font-medium text-brand-900">Estimasi Jumlah (pcs) <span class="text-brand-700" aria-hidden="true">*</span></label>
+                <input id="b2b-jumlah" name="jumlah" type="number" min="1" step="1" required inputmode="numeric" placeholder="Contoh: 100"
+                       class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 placeholder:text-slate-400 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100"
+                       aria-describedby="b2b-error-jumlah">
+                <p id="b2b-error-jumlah" class="mt-2 hidden text-base text-red-700" role="alert"></p>
+              </div>
+              <div class="md:col-span-2">
+                <label for="b2b-tanggal" class="block text-base font-medium text-brand-900">Target Tanggal Selesai / Pakai <span class="font-normal text-slate-500">(opsional)</span></label>
+                <input id="b2b-tanggal" name="tanggal" type="date"
+                       class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 min-h-[48px] focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100">
+              </div>
+              <div class="md:col-span-2">
+                <label for="b2b-catatan" class="block text-base font-medium text-brand-900">Catatan Tambahan <span class="font-normal text-slate-500">(opsional)</span></label>
+                <textarea id="b2b-catatan" name="catatan" rows="4" placeholder="Contoh: Bahan Combed 30s/24s, logo dada + punggung, butuh penawaran resmi..."
+                          class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-base text-slate-800 placeholder:text-slate-400 focus:border-brand-700 focus:outline-none focus:ring-2 focus:ring-brand-100"></textarea>
+              </div>
+            </div>
+
+            <p class="mt-5 text-base text-slate-600">Data ini hanya dipakai untuk menyusun pesan WhatsApp di perangkat Anda. Tidak ada data yang dikirim ke server Teesprint.</p>
+
+            <div class="mt-6">
+              <button type="submit"
+                      class="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-lg bg-wa px-6 py-4 text-lg font-semibold text-white hover:bg-wa-dark min-h-[52px]">
+                Kirim Permintaan via WhatsApp
+              </button>
+            </div>
+          </form>
+
+          <div id="b2b-konfirmasi" class="mt-6 hidden rounded-2xl border border-slate-200 bg-brand-50 p-5 sm:p-6" role="status" aria-live="polite">
+            <p class="text-lg font-semibold text-brand-900">Pesan penawaran sudah disiapkan</p>
+            <p class="mt-2 text-base text-slate-700">WhatsApp akan terbuka di tab baru. Jika browser menahan jendela baru, gunakan tombol di bawah atau salin teks pesannya.</p>
+            <div class="mt-5 flex flex-col sm:flex-row gap-3">
+              <a id="b2b-buka-wa" href="https://wa.me/6281586775147" target="_blank" rel="noopener"
+                 class="inline-flex items-center justify-center rounded-lg bg-wa px-5 py-3 text-base font-semibold text-white hover:bg-wa-dark min-h-[48px]">
+                Buka WhatsApp Sekarang
+              </a>
+              <button type="button" id="b2b-salin"
+                      class="inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-5 py-3 text-base font-semibold text-brand-900 hover:bg-slate-50 min-h-[48px]">
+                Salin Teks Pesan
+              </button>
+            </div>
+            <p id="b2b-salin-status" class="mt-3 hidden text-base text-brand-700"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- CARA PESAN + CTA TENGAH -->
     <section id="cara-pesan" class="bg-slate-50 py-16 md:py-24">
       <div class="mx-auto max-w-6xl px-5">
@@ -362,8 +456,8 @@
             <span class="text-slate-400 group-open:rotate-180 transition-transform" aria-hidden="true">▾</span>
           </summary>
           <div class="mt-4 max-w-3xl space-y-3 text-base leading-relaxed text-slate-300">
-            <p>Halaman ini adalah halaman informasi profil bisnis Teesprint - Vendor Kaos &amp; Jersey Custom. Halaman ini tidak memiliki formulir dan tidak meminta data pribadi pengunjung secara langsung.</p>
-            <p>Jika Anda menekan tombol WhatsApp, Anda akan diarahkan ke aplikasi atau situs WhatsApp. Percakapan, nomor telepon, dan informasi yang Anda kirimkan melalui WhatsApp diproses sesuai kebijakan privasi WhatsApp, dan digunakan oleh Teesprint hanya untuk menanggapi pertanyaan serta keperluan pemesanan Anda.</p>
+            <p>Halaman ini adalah halaman informasi profil bisnis Teesprint - Vendor Kaos &amp; Jersey Custom. Formulir penawaran B2B di halaman ini hanya menyusun pesan WhatsApp di perangkat Anda. Data formulir tidak dikirim ke server Teesprint.</p>
+            <p>Jika Anda menekan tombol WhatsApp atau mengirim formulir penawaran B2B, Anda akan diarahkan ke aplikasi atau situs WhatsApp. Percakapan, nomor telepon, dan informasi yang Anda kirimkan melalui WhatsApp diproses sesuai kebijakan privasi WhatsApp, dan digunakan oleh Teesprint hanya untuk menanggapi pertanyaan serta keperluan pemesanan Anda.</p>
             <p>Halaman ini tidak memasang kode pelacak iklan. Tampilan halaman memuat pustaka Tailwind CSS dari layanan CDN pihak ketiga, yang secara teknis dapat menerima informasi koneksi seperti alamat IP saat halaman dimuat.</p>
             <p>Untuk pertanyaan mengenai data Anda, hubungi kami melalui WhatsApp 0815-8677-5147.</p>
           </div>
@@ -393,6 +487,167 @@
       if (headerLogo && footerLogo) footerLogo.src = headerLogo.src;
       var el = document.getElementById('tahun');
       if (el) el.textContent = String(new Date().getFullYear());
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var form = document.getElementById('form-penawaran-b2b');
+      if (!form) return;
+
+      var WA_NUMBER = '6281586775147';
+      var fields = {
+        namaPic: document.getElementById('b2b-nama-pic'),
+        perusahaan: document.getElementById('b2b-perusahaan'),
+        jenisProduk: document.getElementById('b2b-jenis-produk'),
+        jumlah: document.getElementById('b2b-jumlah')
+      };
+      var tanggal = document.getElementById('b2b-tanggal');
+      var catatan = document.getElementById('b2b-catatan');
+      var konfirmasi = document.getElementById('b2b-konfirmasi');
+      var bukaWa = document.getElementById('b2b-buka-wa');
+      var salinBtn = document.getElementById('b2b-salin');
+      var salinStatus = document.getElementById('b2b-salin-status');
+      var lastMessage = '';
+
+      function setError(input, message) {
+        var errorEl = document.getElementById(input.getAttribute('aria-describedby'));
+        if (message) {
+          input.classList.add('border-red-500');
+          input.setAttribute('aria-invalid', 'true');
+          if (errorEl) {
+            errorEl.textContent = message;
+            errorEl.classList.remove('hidden');
+          }
+        } else {
+          input.classList.remove('border-red-500');
+          input.removeAttribute('aria-invalid');
+          if (errorEl) {
+            errorEl.textContent = '';
+            errorEl.classList.add('hidden');
+          }
+        }
+      }
+
+      function validate() {
+        var firstInvalid = null;
+        var nama = (fields.namaPic.value || '').trim();
+        var perusahaan = (fields.perusahaan.value || '').trim();
+        var jenis = (fields.jenisProduk.value || '').trim();
+        var jumlahRaw = (fields.jumlah.value || '').trim();
+        var jumlah = Number(jumlahRaw);
+
+        if (!nama) {
+          setError(fields.namaPic, 'Nama PIC wajib diisi.');
+          firstInvalid = firstInvalid || fields.namaPic;
+        } else {
+          setError(fields.namaPic, '');
+        }
+
+        if (!perusahaan) {
+          setError(fields.perusahaan, 'Nama perusahaan, pabrik, atau komunitas wajib diisi.');
+          firstInvalid = firstInvalid || fields.perusahaan;
+        } else {
+          setError(fields.perusahaan, '');
+        }
+
+        if (!jenis) {
+          setError(fields.jenisProduk, 'Jenis produk wajib dipilih.');
+          firstInvalid = firstInvalid || fields.jenisProduk;
+        } else {
+          setError(fields.jenisProduk, '');
+        }
+
+        if (!jumlahRaw || !isFinite(jumlah) || jumlah < 1 || Math.floor(jumlah) !== jumlah) {
+          setError(fields.jumlah, 'Estimasi jumlah wajib diisi, minimal 1 pcs.');
+          firstInvalid = firstInvalid || fields.jumlah;
+        } else {
+          setError(fields.jumlah, '');
+        }
+
+        return firstInvalid;
+      }
+
+      function formatTanggal(value) {
+        if (!value) return '';
+        var parts = value.split('-');
+        if (parts.length !== 3) return value;
+        return parts[2] + '/' + parts[1] + '/' + parts[0];
+      }
+
+      function buildMessage() {
+        var lines = [
+          'Halo Teesprint, saya ingin meminta penawaran B2B/Seragam. [Kode: WEB-B2B]',
+          'Nama PIC: ' + fields.namaPic.value.trim(),
+          'Perusahaan/Instansi: ' + fields.perusahaan.value.trim(),
+          'Jenis Produk: ' + fields.jenisProduk.value.trim(),
+          'Estimasi Jumlah: ' + String(Number(fields.jumlah.value)) + ' pcs'
+        ];
+        var tgl = (tanggal.value || '').trim();
+        var note = (catatan.value || '').trim();
+        if (tgl) lines.push('Target Tanggal: ' + formatTanggal(tgl));
+        if (note) lines.push('Catatan: ' + note);
+        return lines.join('\n');
+      }
+
+      function waUrl(message) {
+        return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(message);
+      }
+
+      function showConfirmation(url) {
+        bukaWa.setAttribute('href', url);
+        konfirmasi.classList.remove('hidden');
+        salinStatus.classList.add('hidden');
+        salinStatus.textContent = '';
+      }
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var invalid = validate();
+        if (invalid) {
+          konfirmasi.classList.add('hidden');
+          invalid.focus();
+          return;
+        }
+
+        lastMessage = buildMessage();
+        var url = waUrl(lastMessage);
+        showConfirmation(url);
+        window.open(url, '_blank', 'noopener');
+      });
+
+      ['input', 'change'].forEach(function (evt) {
+        form.addEventListener(evt, function (event) {
+          var target = event.target;
+          if (!target || !target.id) return;
+          if (target === fields.namaPic || target === fields.perusahaan || target === fields.jenisProduk || target === fields.jumlah) {
+            if (target.getAttribute('aria-invalid') === 'true') validate();
+          }
+        });
+      });
+
+      salinBtn.addEventListener('click', function () {
+        if (!lastMessage) return;
+        function done(ok) {
+          salinStatus.textContent = ok ? 'Teks pesan berhasil disalin.' : 'Gagal menyalin. Silakan salin teks secara manual dari WhatsApp.';
+          salinStatus.classList.remove('hidden');
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(lastMessage).then(function () { done(true); }).catch(function () { done(false); });
+        } else {
+          var area = document.createElement('textarea');
+          area.value = lastMessage;
+          area.setAttribute('readonly', '');
+          area.style.position = 'absolute';
+          area.style.left = '-9999px';
+          document.body.appendChild(area);
+          area.select();
+          var ok = false;
+          try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+          document.body.removeChild(area);
+          done(ok);
+        }
+      });
     })();
   </script>
 </body>
