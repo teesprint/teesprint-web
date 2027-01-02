@@ -1,0 +1,133 @@
+{
+  "version": "Juni 2026",
+  "note": "Harga resmi Teesprint untuk ukuran S sampai XL dewasa, kecuali disebut lain. Harga final dikonfirmasi admin setelah cek desain dan tambahan ukuran.",
+  "calculator": {
+    "dtf": {
+      "label": "Kaos Combed + Sablon DTF (satuan / custom)",
+      "areas": [
+        { "id": "depan-a4-dada", "label": "Depan logo dada A4", "harga": 50000 },
+        { "id": "depan-a4", "label": "Depan A4", "harga": 55000 },
+        { "id": "depan-a3", "label": "Depan A3", "harga": 65000 },
+        { "id": "depan-a4-belakang-a3", "label": "Depan A4 + belakang A3", "harga": 75000 },
+        { "id": "dada-a4-belakang-a4", "label": "Logo dada A4 + belakang A4", "harga": 60000 },
+        { "id": "dada-a4-belakang-a3", "label": "Logo dada A4 + belakang A3", "harga": 70000 },
+        { "id": "depan-a4-belakang-a4", "label": "Depan A4 + belakang A4", "harga": 65000 },
+        { "id": "depan-a3-belakang-a3", "label": "Depan A3 + belakang A3", "harga": 85000 }
+      ],
+      "rangeMin": 50000,
+      "rangeMax": 85000,
+      "addon24s": 5000,
+      "addonLenganPanjang": 10000,
+      "addonXxl": 5000,
+      "addonXxxl": 10000
+    },
+    "plastisol": {
+      "label": "Sablon Plastisol",
+      "minQty": 24,
+      "tiers": [
+        { "min": 24, "max": 36, "label": "Tier 24 sampai 36 pcs", "harga": [63000, 66000, 69000, 72000, 75000] },
+        { "min": 37, "max": 50, "label": "Tier 37 sampai 50 pcs", "harga": [61000, 64000, 67000, 70000, 73000] },
+        { "min": 51, "max": 100, "label": "Tier 51 sampai 100 pcs", "harga": [59000, 62000, 65000, 68000, 71000] },
+        { "min": 101, "max": 250, "label": "Tier 101 sampai 250 pcs", "harga": [56000, 59000, 62000, 64000, 67000] },
+        { "min": 251, "max": 500, "label": "Tier 251 sampai 500 pcs", "harga": [54000, 57000, 60000, 63000, 66000] },
+        { "min": 501, "max": 700, "label": "Tier 501 sampai 700 pcs", "harga": [52000, 55000, 58000, 61000, 64000] },
+        { "min": 701, "max": 1000, "label": "Tier 701 sampai 1000 pcs", "harga": [50000, 53000, 56000, 59000, 62000] }
+      ],
+      "addon24s": 5000,
+      "addonLenganPanjang": 10000
+    },
+    "jerseyAtasan": {
+      "label": "Jersey Atasan (Dryfit Premium)",
+      "tiers": [
+        { "min": 1, "max": 5, "label": "Tier 1 sampai 5 pcs", "harga": 90000 },
+        { "min": 6, "max": 11, "label": "Tier 6 sampai 11 pcs", "harga": 80000 },
+        { "min": 12, "max": 23, "label": "Tier 12 sampai 23 pcs", "harga": 75000 },
+        { "min": 24, "max": 49, "label": "Tier 24 sampai 49 pcs", "harga": 70000 },
+        { "min": 50, "max": 99, "label": "Tier 50 sampai 99 pcs", "harga": 65000 },
+        { "min": 100, "max": null, "label": "Tier 100+ pcs", "harga": 60000 }
+      ],
+      "desainLuarKatalog": 20000,
+      "desainGratisMulai": 6,
+      "addonLenganPanjang": 15000,
+      "addonKerahV": 10000,
+      "addonWangkiKancing": 15000,
+      "addonEmbos": 15000
+    },
+    "jerseySetelan": {
+      "label": "Jersey Setelan (Baju + Celana)",
+      "tiers": [
+        { "min": 1, "max": 5, "label": "Tier 1 sampai 5 pcs", "harga": 160000 },
+        { "min": 6, "max": 11, "label": "Tier 6 sampai 11 pcs", "harga": 140000 },
+        { "min": 12, "max": 23, "label": "Tier 12 sampai 23 pcs", "harga": 130000 },
+        { "min": 24, "max": 49, "label": "Tier 24 sampai 49 pcs", "harga": 120000 },
+        { "min": 50, "max": 99, "label": "Tier 50 sampai 99 pcs", "harga": 110000 },
+        { "min": 100, "max": null, "label": "Tier 100+ pcs", "harga": 100000 }
+      ],
+      "addonLenganPanjang": 15000,
+      "addonEmbos": 25000,
+      "addonBoxy": 15000,
+      "anakMinus": 5000
+    },
+    "jerseyBaseball": {
+      "label": "Jersey Baseball (Milano / Brazil)",
+      "tiers": [
+        { "min": 1, "max": 5, "label": "Tier 1 sampai 5 pcs", "harga": 120000 },
+        { "min": 6, "max": 11, "label": "Tier 6 sampai 11 pcs", "harga": 100000 },
+        { "min": 12, "max": 23, "label": "Tier 12 sampai 23 pcs", "harga": 95000 },
+        { "min": 24, "max": 99, "label": "Tier 24 sampai 99 pcs", "harga": 90000 },
+        { "min": 100, "max": null, "label": "Tier 100+ pcs", "harga": 85000 }
+      ],
+      "addonLotto24": 20000,
+      "addonLotto20": 30000,
+      "addonEmbos": 15000
+    },
+    "polo": {
+      "label": "Polo Shirt (Lacos CVC Premium)",
+      "sablon": [
+        { "min": 1, "max": 5, "label": "Tier 1 sampai 5 pcs", "harga": [85000, 90000, 95000, 100000, 105000] },
+        { "min": 6, "max": 11, "label": "Tier 6 sampai 11 pcs", "harga": [80000, 85000, 90000, 95000, 100000] },
+        { "min": 12, "max": 23, "label": "Tier 12 sampai 23 pcs", "harga": [75000, 80000, 85000, 90000, 95000] },
+        { "min": 24, "max": null, "label": "Tier 24+ pcs", "harga": [70000, 75000, 80000, 85000, 90000] }
+      ],
+      "bordir": [
+        { "min": 12, "max": 23, "label": "Tier 12 sampai 23 pcs", "harga": [85000, 90000, 95000, 100000, 105000] },
+        { "min": 24, "max": null, "label": "Tier 24+ pcs", "harga": [80000, 85000, 90000, 95000, 100000] }
+      ],
+      "bordirMinQty": 12
+    },
+    "kemeja": {
+      "label": "Kemeja PDH American Drill",
+      "minQty": 12,
+      "pendek": { "12": 110000, "24": 100000 },
+      "panjang": { "12": 120000, "24": 110000 },
+      "addonTitik": 5000,
+      "addonStrip": 10000
+    },
+    "polos": {
+      "label": "Kaos Polos (Combed 30s / 24s)",
+      "grosirMin": 12,
+      "ecer": {
+        "30s-pendek": 40000,
+        "30s-panjang": 50000,
+        "24s-pendek": 45000,
+        "24s-panjang": 55000
+      },
+      "grosir": {
+        "30s-pendek": 34000,
+        "30s-panjang": 44000,
+        "24s-pendek": 39000,
+        "24s-panjang": 49000
+      }
+    }
+  },
+  "publicHighlights": {
+    "dtfMulai": 50000,
+    "dtfSampai": 85000,
+    "jerseyAtasanMulai": 60000,
+    "jerseyAtasanSatuan": 90000,
+    "poloSablonMulai": 70000,
+    "poloBordirMulai": 80000,
+    "kemejaMulai": 100000,
+    "plastisolMulai": 50000
+  }
+}

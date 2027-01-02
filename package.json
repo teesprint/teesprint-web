@@ -1,0 +1,10 @@
+{
+  "name": "teesprint-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "preview": "npx --yes serve dist -l 4173"
+  }
+}

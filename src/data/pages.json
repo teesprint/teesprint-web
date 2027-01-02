@@ -1,0 +1,161 @@
+{
+  "layanan": [
+    {
+      "slug": "seragam-kerja-pabrik-karawang",
+      "title": "Seragam Kerja Pabrik Karawang",
+      "h1": "Seragam kerja pabrik di Karawang",
+      "description": "Pesan seragam kerja pabrik di Karawang: kaos karyawan, polo, dan kemeja PDH. Produksi Teesprint di Cikampek, kirim ke kawasan industri Karawang.",
+      "eyebrow": "Layanan B2B",
+      "priceKey": "kemejaMulai",
+      "priceLabel": "Kemeja PDH mulai",
+      "intro": "Pabrik dan perusahaan di Karawang biasanya butuh seragam yang rapi, tahan dipakai, dan mudah dikenali. Teesprint membantu pengadaan kaos karyawan, polo bordir, dan kemeja PDH dari workshop di Cikampek.",
+      "sections": [
+        { "h": "Pilihan seragam yang sering dipesan", "p": "Untuk harian produksi, kaos Combed dengan logo dada sering dipilih karena ringan. Untuk supervisor atau tamu, polo Lacos CVC atau kemeja PDH American Drill lebih formal. Bordir cocok untuk logo perusahaan yang ingin tampil rapi dalam jangka panjang." },
+        { "h": "Alur order untuk HRD dan purchasing", "p": "Kirim jumlah karyawan, rekap ukuran, posisi logo, dan target tanggal pakai. Anda bisa isi formulir penawaran B2B atau langsung WhatsApp. Harga mengikuti pricelist resmi, lalu dikonfirmasi setelah desain dicek." },
+        { "h": "Jangkauan Karawang", "p": "Workshop Teesprint ada di Cikampek, masih di Kabupaten Karawang. Pesanan bisa diambil atau dikirim ke area Karawang dan kota lain. Untuk pengiriman luar kota, sebutkan alamat dan PIC penerima." }
+      ],
+      "faqs": [
+        { "q": "Berapa minimal order kemeja PDH?", "a": "Kemeja PDH American Drill minimal 12 pcs. Harga sudah termasuk 3 titik bordir." },
+        { "q": "Apakah bisa bordir logo perusahaan?", "a": "Bisa. Polo bordir mulai 12 pcs. Kemeja PDH sudah termasuk 3 titik bordir." }
+      ]
+    },
+    {
+      "slug": "kaos-sablon-cikampek",
+      "title": "Kaos Sablon Cikampek",
+      "h1": "Kaos sablon custom di Cikampek",
+      "description": "Sablon kaos custom di Cikampek, satuan maupun lusinan. DTF untuk desain berwarna, plastisol untuk jumlah besar. Teesprint, Karawang.",
+      "eyebrow": "Sablon kaos",
+      "priceKey": "dtfMulai",
+      "priceLabel": "Sablon DTF mulai",
+      "intro": "Butuh kaos sablon di Cikampek untuk acara, komunitas, atau seragam harian? Teesprint mengerjakan sablon DTF satuan dan sablon plastisol mulai 24 pcs, langsung dari tempat produksi di Cikampek Barat.",
+      "sections": [
+        { "h": "Satuan atau lusinan", "p": "Sablon DTF cocok kalau Anda hanya butuh beberapa pcs atau desainnya penuh warna. Plastisol lebih masuk akal untuk jumlah besar dengan warna terbatas. Keduanya memakai pricelist resmi Teesprint." },
+        { "h": "Bahan kaos", "p": "Pilihan umum adalah Cotton Combed 30s. Combed 24s lebih tebal dengan tambahan biaya. Ada juga kaos polos jika Anda hanya butuh bajunya dulu, lalu sablon menyusul." },
+        { "h": "Datang atau kirim desain", "p": "Anda bisa konsultasi lewat WhatsApp, kirim file desain, atau datang ke alamat Teesprint di Perum Villa Permata Raya, Cikampek. Jam operasional Senin sampai Jumat 08.00 sampai 19.00 WIB, Sabtu 08.00 sampai 17.00 WIB." }
+      ],
+      "faqs": [
+        { "q": "Bisa sablon satuan di Cikampek?", "a": "Bisa. Kaos Combed dengan sablon DTF bisa dipesan satuan. Plastisol minimal 24 pcs." },
+        { "q": "Berapa kisaran harga sablon DTF?", "a": "Menurut pricelist resmi, sablon DTF kaos Combed 30s berkisar sesuai area cetak, dari logo dada sampai depan dan belakang." }
+      ]
+    },
+    {
+      "slug": "jersey-custom-karawang",
+      "title": "Jersey Custom Karawang",
+      "h1": "Jersey custom printing di Karawang",
+      "description": "Jersey custom untuk tim, sekolah, dan kantor di Karawang. Atasan, setelan, dan baseball. Produksi Teesprint Cikampek.",
+      "eyebrow": "Jersey custom",
+      "priceKey": "jerseyAtasanSatuan",
+      "priceLabel": "Jersey atasan satuan",
+      "intro": "Tim futsal, basket, komunitas, dan kantor di Karawang bisa pesan jersey custom printing di Teesprint. Tersedia jersey atasan, setelan, dan baseball dengan bahan dryfit premium.",
+      "sections": [
+        { "h": "Nama, nomor, dan logo tim", "p": "Kirim desain, warna, serta daftar nama dan nomor jika diperlukan. Desain di luar katalog ada biaya untuk pesanan satuan, dan gratis mulai 6 pcs." },
+        { "h": "Harga mengikuti jumlah", "p": "Semakin banyak pcs, harga per jersey biasanya lebih rendah sesuai tier pricelist. Cek estimasi di kalkulator, lalu konfirmasi jika ada lengan panjang, kerah wangki, atau bahan emboss." },
+        { "h": "Untuk tim di Karawang dan sekitarnya", "p": "Pesanan dari Karawang, Cikampek, Purwakarta, dan Bekasi bisa diatur ambil atau kirim. Untuk luar kota, Teesprint juga melayani pengiriman." }
+      ],
+      "faqs": [
+        { "q": "Apakah jersey bisa satuan?", "a": "Bisa. Jersey atasan, setelan, dan baseball tersedia mulai 1 pcs dengan harga satuan sesuai pricelist." },
+        { "q": "Bisa tambah nama punggung?", "a": "Bisa. Kirim daftar nama dan nomor saat konsultasi agar produksi tidak tertukar." }
+      ]
+    },
+    {
+      "slug": "polo-bordir-perusahaan",
+      "title": "Polo Bordir Perusahaan",
+      "h1": "Polo bordir untuk perusahaan",
+      "description": "Polo shirt bordir untuk perusahaan, kantor, dan instansi. Bahan Lacos CVC Premium, minimal 12 pcs untuk bordir. Teesprint Cikampek Karawang.",
+      "eyebrow": "Polo perusahaan",
+      "priceKey": "poloBordirMulai",
+      "priceLabel": "Polo bordir mulai",
+      "intro": "Polo bordir sering dipakai sebagai seragam kantor karena terlihat rapi dan logonya lebih tahan. Teesprint mengerjakan polo Lacos CVC Premium dengan sablon mulai 1 pcs atau bordir mulai 12 pcs.",
+      "sections": [
+        { "h": "Sablon atau bordir", "p": "Sablon polo bisa mulai satuan. Bordir polo minimal 12 pcs. Jumlah titik logo memengaruhi harga, dari 1 sampai 5 titik sesuai pricelist." },
+        { "h": "Cocok untuk identitas perusahaan", "p": "Warna polo dan posisi logo bisa disesuaikan. Untuk pengadaan kantor atau pabrik, kirim mockup logo dan jumlah karyawan agar penawaran lebih tepat." },
+        { "h": "Ukuran besar", "p": "Ukuran XXL ke atas ada tambahan kelipatan sesuai pricelist. Sertakan rekap size sejak awal." }
+      ],
+      "faqs": [
+        { "q": "Minimal bordir polo berapa?", "a": "Bordir polo mulai 12 pcs. Di bawah itu bisa memakai sablon." },
+        { "q": "Apakah harga sudah termasuk polo?", "a": "Ya. Harga polo di pricelist sudah termasuk kaos polo dan aplikasi sablon atau bordir sesuai titik yang dipilih." }
+      ]
+    },
+    {
+      "slug": "kaos-event-komunitas",
+      "title": "Kaos Event dan Komunitas",
+      "h1": "Kaos event dan komunitas",
+      "description": "Kaos custom untuk event, komunitas, sekolah, dan gathering. Sablon DTF satuan atau lusinan dari Teesprint Cikampek.",
+      "eyebrow": "Event dan komunitas",
+      "priceKey": "dtfMulai",
+      "priceLabel": "Kaos sablon mulai",
+      "intro": "Kaos event dan komunitas biasanya butuh desain yang cepat dipahami dan jumlah yang jelas. Teesprint membantu kaos panitia, peserta, dan merchandise komunitas dengan sablon DTF atau plastisol sesuai jumlah.",
+      "sections": [
+        { "h": "Desain depan dan belakang", "p": "Banyak kaos event memakai logo depan dan desain punggung. Pilih area sablon sesuai kebutuhan, karena harga DTF mengikuti area cetak." },
+        { "h": "Jumlah peserta berubah", "p": "Kalau jumlah masih bisa berubah, DTF lebih fleksibel untuk tambahan pcs. Jika jumlah sudah pasti dan desain sederhana, plastisol bisa lebih efisien mulai 24 pcs." },
+        { "h": "Jadwal acara", "p": "Sebutkan tanggal acara saat konsultasi. Semakin awal brief masuk, semakin longgar waktu produksi dan pengecekan size." }
+      ],
+      "faqs": [
+        { "q": "Bisa pesan kaos komunitas kurang dari 24 pcs?", "a": "Bisa, dengan sablon DTF. Plastisol minimal 24 pcs." },
+        { "q": "Apakah bisa kirim ke luar Cikampek?", "a": "Bisa. Teesprint melayani Cikampek, Karawang, Purwakarta, Bekasi, dan pengiriman ke seluruh Indonesia." }
+      ]
+    }
+  ],
+  "area": [
+    {
+      "slug": "cikampek",
+      "title": "Konveksi dan Sablon Cikampek",
+      "h1": "Jasa kaos, jersey, dan seragam di Cikampek",
+      "description": "Teesprint di Cikampek melayani sablon kaos, jersey custom, bordir, dan seragam kerja. Alamat di Cikampek Barat, Karawang.",
+      "eyebrow": "Area layanan",
+      "intro": "Teesprint berbasis di Cikampek Barat. Pelanggan bisa konsultasi WhatsApp atau datang ke workshop untuk kaos custom, jersey, polo, kemeja, dan seragam komunitas.",
+      "sections": [
+        { "h": "Dekat untuk cek bahan dan hasil", "p": "Karena produksinya di Cikampek, pemesan lokal lebih mudah membahas bahan, warna, dan contoh hasil. Alamat lengkap ada di bagian lokasi situs ini." },
+        { "h": "Layanan yang tersedia", "p": "Sablon DTF, sablon plastisol, jersey printing, polo, bordir, kaos polos, dan seragam kerja. Estimasi harga bisa dicek di kalkulator sebelum chat admin." }
+      ]
+    },
+    {
+      "slug": "karawang",
+      "title": "Vendor Kaos dan Seragam Karawang",
+      "h1": "Vendor kaos dan seragam di Karawang",
+      "description": "Vendor kaos custom, jersey, dan seragam pabrik untuk Karawang. Teesprint produksi di Cikampek, melayani perusahaan dan komunitas Karawang.",
+      "eyebrow": "Area layanan",
+      "intro": "Banyak perusahaan di Karawang membutuhkan seragam karyawan dan kaos kegiatan. Teesprint melayani pemesan Karawang dari workshop di Cikampek, dengan opsi ambil atau kirim.",
+      "sections": [
+        { "h": "Untuk pabrik dan kantor", "p": "Seragam kerja, polo bordir, dan kemeja PDH bisa diajukan lewat formulir B2B. Sertakan jumlah, size, dan logo perusahaan." },
+        { "h": "Untuk komunitas dan event", "p": "Kaos sablon dan jersey custom juga dilayani untuk sekolah, komunitas, dan panitia acara di Karawang." }
+      ]
+    },
+    {
+      "slug": "purwakarta",
+      "title": "Kaos Custom dan Seragam Purwakarta",
+      "h1": "Kaos custom dan seragam untuk Purwakarta",
+      "description": "Pesan kaos sablon, jersey, dan seragam kerja untuk Purwakarta. Produksi Teesprint di Cikampek, Karawang, dengan pengiriman.",
+      "eyebrow": "Area layanan",
+      "intro": "Pemesan dari Purwakarta bisa order kaos, jersey, dan seragam di Teesprint tanpa harus datang setiap tahap. Brief, desain, dan konfirmasi size bisa lewat WhatsApp.",
+      "sections": [
+        { "h": "Order jarak dekat dari Cikampek", "p": "Cikampek dan Purwakarta masih berdekatan, jadi koordinasi sample atau pengambilan bisa diatur. Jika lebih praktis dikirim, sebutkan alamat lengkap." },
+        { "h": "Cocok untuk sekolah, komunitas, dan usaha", "p": "Kaos event, jersey tim, dan polo kerja bisa dihitung dulu di kalkulator, lalu dikonfirmasi admin." }
+      ]
+    },
+    {
+      "slug": "bekasi",
+      "title": "Sablon Kaos dan Seragam Bekasi",
+      "h1": "Sablon kaos dan seragam untuk Bekasi",
+      "description": "Layanan kaos custom, jersey, dan seragam kerja untuk pemesan di Bekasi. Teesprint Cikampek, kirim ke Bekasi dan sekitarnya.",
+      "eyebrow": "Area layanan",
+      "intro": "Perusahaan dan komunitas di Bekasi bisa pesan kaos sablon, jersey, dan seragam di Teesprint. Produksi dilakukan di Cikampek, lalu pesanan dikirim atau diambil sesuai kesepakatan.",
+      "sections": [
+        { "h": "Pengadaan seragam", "p": "Untuk HRD atau purchasing di Bekasi, gunakan formulir penawaran B2B. Cantumkan jumlah, jenis pakaian, dan target tanggal." },
+        { "h": "Kaos satuan dan tim", "p": "Sablon DTF bisa satuan. Jersey dan kaos komunitas mengikuti jumlah pesanan. Semua harga mengacu pricelist resmi." }
+      ]
+    },
+    {
+      "slug": "kirim-seluruh-indonesia",
+      "title": "Kirim Kaos Custom ke Seluruh Indonesia",
+      "h1": "Order kaos dan seragam, kirim ke seluruh Indonesia",
+      "description": "Teesprint melayani order kaos, jersey, dan seragam dari seluruh Indonesia. Produksi di Cikampek, Karawang, lalu dikirim ke alamat pemesan.",
+      "eyebrow": "Pengiriman nasional",
+      "intro": "Tidak harus berada di Cikampek untuk order. Teesprint menerima pesanan dari seluruh Indonesia. Konsultasi, desain, dan konfirmasi size dilakukan jarak jauh, lalu barang dikirim ke alamat tujuan.",
+      "sections": [
+        { "h": "Cara order dari luar kota", "p": "Kirim jenis produk, jumlah, size, dan desain lewat WhatsApp. Untuk instansi, isi formulir B2B. Setelah harga dan waktu dikonfirmasi, produksi berjalan sesuai kesepakatan." },
+        { "h": "Yang perlu disiapkan", "p": "Alamat lengkap, nomor PIC, dan catatan jika ada ukuran besar. Semakin lengkap datanya, semakin kecil risiko kiriman tertunda karena revisi." }
+      ]
+    }
+  ]
+}

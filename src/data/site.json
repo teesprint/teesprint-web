@@ -1,0 +1,25 @@
+{
+  "name": "Teesprint",
+  "legalName": "PT Printwear Labs Indonesia",
+  "tagline": "Vendor kaos, jersey, dan seragam custom",
+  "url": "https://teesprint.id",
+  "locale": "id_ID",
+  "whatsapp": "6281586775147",
+  "whatsappDisplay": "0815-8677-5147",
+  "instagram": "https://www.instagram.com/teesprint.id",
+  "instagramHandle": "@teesprint.id",
+  "address": {
+    "street": "Jl. Perum Villa Permata Raya No.28 Blok EF 5, Cikampek Bar., Kec. Cikampek",
+    "full": "Jl. Perum Villa Permata Raya No.28 Blok EF 5, Cikampek Bar., Kec. Cikampek, Karawang, Jawa Barat 41373",
+    "locality": "Karawang",
+    "region": "Jawa Barat",
+    "postalCode": "41373",
+    "country": "ID"
+  },
+  "hours": [
+    { "days": "Senin sampai Jumat", "time": "08.00 sampai 19.00 WIB" },
+    { "days": "Sabtu", "time": "08.00 sampai 17.00 WIB" },
+    { "days": "Minggu", "time": "Tutup" }
+  ],
+  "areaServed": ["Cikampek", "Karawang", "Purwakarta", "Bekasi", "Indonesia"]
+}
