@@ -88,6 +88,13 @@
     }
   }
 
+  form.addEventListener("input", function () {
+    if (form.querySelector("[aria-invalid='true']")) validate();
+  });
+  form.addEventListener("change", function () {
+    if (form.querySelector("[aria-invalid='true']")) validate();
+  });
+
   form.addEventListener("submit", function (event) {
     event.preventDefault();
     var invalid = validate();

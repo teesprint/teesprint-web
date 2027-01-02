@@ -10,7 +10,10 @@ const required = [
   "penawaran/index.html",
   "portofolio/index.html",
   "artikel/index.html",
-  "health.json"
+  "health.json",
+  "layanan/index.html",
+  "area/index.html",
+  "favicon.ico"
 ];
 
 let failed = 0;

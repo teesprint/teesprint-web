@@ -182,7 +182,7 @@ function layout({ title, description, canonical, body, jsonLd = [], extraHead = 
   <meta name="twitter:title" content="${esc(title)}">
   <meta name="twitter:description" content="${esc(description)}">
   <meta name="twitter:image" content="${esc(ogImage)}">
-  <link rel="icon" href="/assets/img/logo.webp" type="image/webp">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="preload" href="/assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css">
   ${extraHead}
@@ -196,7 +196,7 @@ function layout({ title, description, canonical, body, jsonLd = [], extraHead = 
         <img src="/assets/img/logo.webp" alt="Logo Teesprint" width="320" height="128">
       </a>
       <nav class="nav" aria-label="Navigasi utama">
-        <a href="/layanan/kaos-sablon-cikampek">Layanan</a>
+        <a href="/layanan">Layanan</a>
         <a href="/portofolio">Portofolio</a>
         <a href="/harga">Harga</a>
         <a href="/artikel">Artikel</a>
@@ -206,7 +206,7 @@ function layout({ title, description, canonical, body, jsonLd = [], extraHead = 
       <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
     </div>
     <div class="wrap mobile-nav" id="mobile-nav">
-      <a href="/layanan/kaos-sablon-cikampek">Layanan</a>
+      <a href="/layanan">Layanan</a>
       <a href="/portofolio">Portofolio</a>
       <a href="/harga">Harga</a>
       <a href="/artikel">Artikel</a>
@@ -460,6 +460,7 @@ function build() {
   copyDir(path.join(root, "src/js"), path.join(dist, "assets/js"));
   copyDir(path.join(root, "src/fonts"), path.join(dist, "assets/fonts"));
   copyDir(path.join(root, "src/assets"), path.join(dist, "assets/img"));
+  fs.copyFileSync(path.join(root, "src/assets/favicon.ico"), path.join(dist, "favicon.ico"));
   copyDir(path.join(root, "src/gallery"), path.join(dist, "assets/gallery"));
   fs.copyFileSync(path.join(root, "src/data/pricelist.json"), path.join(dist, "assets/pricelist.json"));
 
@@ -498,7 +499,7 @@ function build() {
     </div></section>
     <section class="section section-alt"><div class="wrap">
       <h2>Portofolio</h2>
-      <p class="lead">Foto asli dari produksi Teesprint. Galeri terisi otomatis dari folder foto.</p>
+      <p class="lead">Foto asli dari produksi Teesprint di Cikampek.</p>
       <div style="margin-top:16px">${galleryHtml(gallery, 8)}</div>
       <p style="margin-top:16px"><a class="btn btn-secondary" href="/portofolio">Lihat semua foto</a></p>
     </div></section>
@@ -535,7 +536,7 @@ function build() {
     title: "Harga dan Kalkulator Resmi Teesprint",
     description: "Hitung estimasi harga kaos, jersey, polo, kemeja, dan sablon berdasarkan pricelist resmi Teesprint Juni 2026.",
     canonical: "/harga",
-    body: calculatorSection() + ctaBand(),
+    body: `<section class="hero"><div class="wrap"><p class="eyebrow">Pricelist resmi</p><h1>Harga dan kalkulator resmi Teesprint</h1><p class="lead">Hitung estimasi sebelum chat admin. Angka mengikuti pricelist resmi ${esc(pricelist.version)}.</p></div></section>` + calculatorSection() + ctaBand(),
     extraHead: `<script>window.TEESPRINT_PRICELIST=${JSON.stringify(pricelist)};</script>`,
     scripts: ["/assets/js/calculator.js"]
   }));
@@ -545,7 +546,7 @@ function build() {
     title: "Penawaran B2B Seragam Pabrik | Teesprint",
     description: "Formulir penawaran B2B untuk seragam pabrik, polo, dan kaos karyawan. Kirim ke WhatsApp Teesprint 0815-8677-5147.",
     canonical: "/penawaran",
-    body: b2bSection() + ctaBand(),
+    body: `<section class="hero"><div class="wrap"><p class="eyebrow">Pengadaan</p><h1>Penawaran B2B dan seragam pabrik</h1><p class="lead">Isi data kebutuhan, lalu kirim ke WhatsApp Teesprint.</p></div></section>` + b2bSection() + ctaBand(),
     scripts: ["/assets/js/b2b.js"]
   }));
   urls.push("/penawaran");
@@ -554,9 +555,25 @@ function build() {
     title: "Portofolio Produksi Teesprint",
     description: "Galeri foto asli kaos, polo, jersey, rompi, dan tempat produksi Teesprint di Cikampek.",
     canonical: "/portofolio",
-    body: `<section class="section"><div class="wrap"><p class="eyebrow">Portofolio</p><h1>Hasil produksi Teesprint</h1><p class="lead">Foto diambil dari pekerjaan dan tempat produksi. Tambah foto baru di folder galeri, lalu situs akan menampilkannya otomatis.</p><div style="margin-top:20px">${galleryHtml(gallery)}</div></div></section>${ctaBand()}`,
+    body: `<section class="section"><div class="wrap"><p class="eyebrow">Portofolio</p><h1>Hasil produksi Teesprint</h1><p class="lead">Foto diambil dari pekerjaan dan tempat produksi Teesprint.</p><div style="margin-top:20px">${galleryHtml(gallery)}</div></div></section>${ctaBand()}`,
   }));
   urls.push("/portofolio");
+
+  write(path.join(dist, "layanan/index.html"), layout({
+    title: "Layanan Kaos, Jersey, dan Seragam | Teesprint",
+    description: "Daftar layanan Teesprint: seragam kerja pabrik, kaos sablon, jersey custom, polo bordir, dan kaos event.",
+    canonical: "/layanan",
+    body: `<section class="section"><div class="wrap"><p class="eyebrow">Layanan</p><h1>Layanan custom apparel Teesprint</h1><div class="grid-2" style="margin-top:20px">${pages.layanan.map((item) => `<a class="card link-card" href="/layanan/${item.slug}"><h2>${esc(item.title)}</h2><p class="muted">${esc(item.description)}</p></a>`).join("")}</div></div></section>${ctaBand()}`
+  }));
+  urls.push("/layanan");
+
+  write(path.join(dist, "area/index.html"), layout({
+    title: "Area Layanan Teesprint | Cikampek, Karawang, Purwakarta, Bekasi",
+    description: "Teesprint melayani Cikampek, Karawang, Purwakarta, Bekasi, dan pengiriman ke seluruh Indonesia.",
+    canonical: "/area",
+    body: `<section class="section"><div class="wrap"><p class="eyebrow">Area</p><h1>Area layanan Teesprint</h1><div class="grid-2" style="margin-top:20px">${pages.area.map((item) => `<a class="card link-card" href="/area/${item.slug}"><h2>${esc(item.title)}</h2><p class="muted">${esc(item.description)}</p></a>`).join("")}</div></div></section>${ctaBand()}`
+  }));
+  urls.push("/area");
 
   write(path.join(dist, "artikel/index.html"), layout({
     title: "Artikel Kaos, Seragam, dan Jersey | Teesprint",
