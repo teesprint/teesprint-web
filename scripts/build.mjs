@@ -8,6 +8,7 @@ const site = JSON.parse(fs.readFileSync(path.join(root, "src/data/site.json"), "
 const pricelist = JSON.parse(fs.readFileSync(path.join(root, "src/data/pricelist.json"), "utf8"));
 const pages = JSON.parse(fs.readFileSync(path.join(root, "src/data/pages.json"), "utf8"));
 const captions = JSON.parse(fs.readFileSync(path.join(root, "src/gallery/captions.json"), "utf8"));
+const ulasan = JSON.parse(fs.readFileSync(path.join(root, "src/data/ulasan-google.json"), "utf8"));
 
 const WA = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Halo Teesprint, saya ingin tanya dan pesan custom apparel. [Kode: WEB]")}`;
 const REVIEW = site.googleReview;
@@ -275,6 +276,59 @@ function faqHtml(faqs) {
     <details><summary>${esc(item.q)}</summary><p>${esc(item.a)}</p></details>`).join("")}</div></section>`;
 }
 
+function formatRating(n) {
+  return String(n).replace(".", ",");
+}
+
+function reviewTextHtml(text) {
+  return esc(text).replace(/\n/g, "<br>");
+}
+
+function reviewCard(review) {
+  const initial = esc((review.name || "?").trim().charAt(0).toUpperCase() || "?");
+  return `<article class="card review-item">
+    <div class="review-head">
+      <span class="review-avatar" aria-hidden="true">${initial}</span>
+      <div>
+        <p class="review-name">${esc(review.name)}</p>
+        <p class="review-stars" aria-label="5 dari 5 bintang">★★★★★</p>
+      </div>
+    </div>
+    <p class="review-text">${reviewTextHtml(review.text)}</p>
+    <p class="review-source">Ulasan dari Google</p>
+  </article>`;
+}
+
+function matchingReviews(keywords) {
+  if (!keywords || !keywords.length) return [];
+  return ulasan.reviews.filter((review) => {
+    const text = String(review.text || "").toLowerCase();
+    return keywords.some((word) => text.includes(String(word).toLowerCase()));
+  });
+}
+
+function testimonialsSection({ limit = 9, reviews = ulasan.reviews, more = true } = {}) {
+  const shown = reviews.slice(0, limit);
+  if (!shown.length) return "";
+  const ratingLabel = `${formatRating(ulasan.rating)} dari ${ulasan.totalReviews} ulasan Google`;
+  return `<section class="section" id="apa-kata-mereka">
+    <div class="wrap">
+      <p class="eyebrow">Ulasan dari Google</p>
+      <h2>Apa kata mereka</h2>
+      <p class="review-badge">${esc(ratingLabel)}</p>
+      <p class="lead">Ulasan bintang 5 dari pelanggan di Google Maps. Teks ditampilkan apa adanya.</p>
+      <div class="review-grid" id="review-grid" data-limit="${limit}">
+        ${shown.map(reviewCard).join("")}
+      </div>
+      ${more && reviews.length > limit ? `<p style="margin-top:16px"><button class="btn btn-secondary" type="button" id="review-more">Lihat lebih banyak</button></p>` : ""}
+      <div class="hero-actions">
+        <a class="btn btn-secondary" href="${esc(ulasan.placeUrl)}" target="_blank" rel="noopener">Lihat semua ulasan di Google Maps</a>
+        <a class="btn btn-primary" href="${REVIEW}" target="_blank" rel="noopener">Beri ulasan di Google</a>
+      </div>
+    </div>
+  </section>`;
+}
+
 function reviewSection() {
   return `<section class="section" id="ulasan-google"><div class="wrap"><div class="card review-card">
     <p class="eyebrow">Ulasan pelanggan</p>
@@ -514,6 +568,7 @@ function build() {
       <div style="margin-top:16px">${galleryHtml(gallery, 8)}</div>
       <p style="margin-top:16px"><a class="btn btn-secondary" href="/portofolio">Lihat semua foto</a></p>
     </div></section>
+    ${testimonialsSection({ limit: 9 })}
     ${reviewSection()}
     ${calculatorSection()}
     ${b2bSection()}
@@ -539,8 +594,8 @@ function build() {
     canonical: "/",
     body: homeBody,
     jsonLd: [faqLd(homeFaq)],
-    extraHead: `<script>window.TEESPRINT_PRICELIST=${JSON.stringify(pricelist)};</script>`,
-    scripts: ["/assets/js/calculator.js", "/assets/js/b2b.js"]
+    extraHead: `<script>window.TEESPRINT_PRICELIST=${JSON.stringify(pricelist)};</script><script>window.TEESPRINT_ULASAN=${JSON.stringify(ulasan.reviews)};</script>`,
+    scripts: ["/assets/js/calculator.js", "/assets/js/b2b.js", "/assets/js/ulasan.js"]
   }));
   urls.push("/");
 
@@ -630,6 +685,7 @@ function build() {
       body: `<section class="hero"><div class="wrap"><p class="breadcrumbs"><a href="/">Beranda</a> / Layanan</p><p class="eyebrow">${esc(item.eyebrow)}</p><h1>${esc(item.h1)}</h1><p class="lead">${esc(item.intro)}</p>${price ? `<p><span class="price-chip">${esc(item.priceLabel)} ${rp(price)}</span></p>` : ""}<div class="hero-actions"><a class="btn btn-primary" href="${WA}" target="_blank" rel="noopener">Chat WhatsApp</a><a class="btn btn-secondary" href="/penawaran">Formulir B2B</a><a class="btn btn-ghost" href="/harga">Hitung harga</a></div></div></section>
       <section class="section"><div class="wrap grid-2">${item.sections.map((s) => `<article class="card"><h2>${esc(s.h)}</h2><p>${esc(s.p)}</p></article>`).join("")}</div></section>
       <section class="section section-alt"><div class="wrap"><h2>Halaman terkait</h2><p><a href="/layanan/kaos-sablon-cikampek">Kaos sablon Cikampek</a> · <a href="/area/karawang">Karawang</a> · <a href="/artikel">Artikel</a> · <a href="/portofolio">Portofolio</a></p></div></section>
+      ${testimonialsSection({ limit: 3, reviews: matchingReviews(item.reviewKeywords), more: false })}
       ${faqHtml(item.faqs)}${ctaBand()}`,
       jsonLd: [faqLd(item.faqs), {
         "@context": "https://schema.org",

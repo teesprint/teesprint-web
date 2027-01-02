@@ -1,6 +1,9 @@
 import fs from "node:fs";
 import path from "node:path";
 
+const ulasan = JSON.parse(fs.readFileSync("src/data/ulasan-google.json", "utf8"));
+const ratingLabel = `${String(ulasan.rating).replace(".", ",")} dari ${ulasan.totalReviews} ulasan Google`;
+
 const dist = path.resolve("dist");
 const required = [
   "index.html",
@@ -71,6 +74,10 @@ if (!home.includes("Villa Permata Raya")) fail("home missing current address");
 if (!home.includes("FAQPage")) fail("home missing FAQ schema");
 if (!home.includes("https://g.page/r/CWR_5SxfEspeEBM")) fail("home missing Google profile in schema or links");
 if (!home.includes("ulasan-google")) fail("home missing review section");
+if (!home.includes("Apa kata mereka")) fail("home missing testimonials heading");
+if (!home.includes(ratingLabel)) fail("home missing rating badge from data");
+if (!home.includes("Lihat semua ulasan di Google Maps")) fail("home missing Google Maps reviews link");
+if (home.includes("aggregateRating") || home.includes('"@type":"Review"') || home.includes('"@type": "Review"')) fail("home must not include self-serving review schema");
 
 const articleCount = fs.readdirSync(path.join(dist, "artikel")).filter((n) => n !== "index.html").length;
 if (articleCount < 5) fail("need at least 5 articles");
