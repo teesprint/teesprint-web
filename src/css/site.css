@@ -218,6 +218,16 @@ textarea { min-height: 110px; }
   padding: 40px 0 100px;
 }
 .site-footer a { color: #fff; }
+.btn-review,
+.site-footer a.btn-review,
+.site-footer a.btn-review:hover {
+  background: var(--yellow);
+  color: var(--navy);
+  margin-top: 8px;
+}
+.btn-review:hover,
+.site-footer a.btn-review:hover { background: #e6b422; color: var(--navy); }
+.review-card { max-width: 720px; }
 .site-footer h2 { color: #fff; font-size: 18px; }
 .footer-grid { display: grid; gap: 24px; }
 .footer-logo { background: #fff; display: inline-flex; border-radius: 14px; padding: 8px 10px; }

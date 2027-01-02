@@ -52,6 +52,8 @@ for (const file of pages) {
   if (html.includes("Taman Senopati")) fail(rel + " has old address");
   if (html.includes("—")) fail(rel + " has em dash");
   if (html.includes("cdn.tailwindcss.com")) fail(rel + " still uses Tailwind CDN");
+  if (!html.includes("https://g.page/r/CWR_5SxfEspeEBM/review")) fail(rel + " missing Google review link");
+  if (!html.includes("Beri ulasan di Google")) fail(rel + " missing review button text");
   const imgs = [...html.matchAll(/<img\b[^>]*>/g)];
   for (const img of imgs) {
     if (!/\balt="[^"]+"/.test(img[0])) fail(rel + " image missing alt");
@@ -67,6 +69,8 @@ if (!home.includes('"@type":"LocalBusiness"') && !home.includes('"@type": "Local
 if (!home.includes("PT Printwear Labs Indonesia")) fail("home missing parent org");
 if (!home.includes("Villa Permata Raya")) fail("home missing current address");
 if (!home.includes("FAQPage")) fail("home missing FAQ schema");
+if (!home.includes("https://g.page/r/CWR_5SxfEspeEBM")) fail("home missing Google profile in schema or links");
+if (!home.includes("ulasan-google")) fail("home missing review section");
 
 const articleCount = fs.readdirSync(path.join(dist, "artikel")).filter((n) => n !== "index.html").length;
 if (articleCount < 5) fail("need at least 5 articles");

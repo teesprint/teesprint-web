@@ -10,6 +10,7 @@ const pages = JSON.parse(fs.readFileSync(path.join(root, "src/data/pages.json"),
 const captions = JSON.parse(fs.readFileSync(path.join(root, "src/gallery/captions.json"), "utf8"));
 
 const WA = `https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Halo Teesprint, saya ingin tanya dan pesan custom apparel. [Kode: WEB]")}`;
+const REVIEW = site.googleReview;
 
 function rp(n) {
   return "Rp" + String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
@@ -137,7 +138,7 @@ function localBusinessLd() {
       addressCountry: site.address.country
     },
     areaServed: site.areaServed.map((name) => ({ "@type": "Place", name })),
-    sameAs: [site.instagram],
+    sameAs: [site.instagram, site.googleProfile],
     openingHoursSpecification: [
       { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "08:00", closes: "19:00" },
       { "@type": "OpeningHoursSpecification", dayOfWeek: "Saturday", opens: "08:00", closes: "17:00" }
@@ -225,6 +226,7 @@ function layout({ title, description, canonical, body, jsonLd = [], extraHead = 
         <p>${esc(site.address.full)}</p>
         <p>WhatsApp: <a class="wa-number" href="${WA}">${esc(site.whatsappDisplay)}</a></p>
         <p>Instagram: <a href="${site.instagram}" target="_blank" rel="noopener">${esc(site.instagramHandle)}</a></p>
+        <p><a class="btn btn-review" href="${REVIEW}" target="_blank" rel="noopener">Beri ulasan di Google</a></p>
         <p>Brand dari ${esc(site.legalName)}</p>
       </div>
       <div>
@@ -271,6 +273,15 @@ function faqHtml(faqs) {
   if (!faqs || !faqs.length) return "";
   return `<section class="section"><div class="wrap faq"><h2>Pertanyaan yang sering diajukan</h2>${faqs.map((item) => `
     <details><summary>${esc(item.q)}</summary><p>${esc(item.a)}</p></details>`).join("")}</div></section>`;
+}
+
+function reviewSection() {
+  return `<section class="section" id="ulasan-google"><div class="wrap"><div class="card review-card">
+    <p class="eyebrow">Ulasan pelanggan</p>
+    <h2>Sudah pernah pesan di Teesprint?</h2>
+    <p class="lead">Kalau hasil kaos, jersey, atau seragamnya sesuai, bantu calon pemesan lain dengan ulasan singkat di Google.</p>
+    <p style="margin-top:16px"><a class="btn btn-primary" href="${REVIEW}" target="_blank" rel="noopener">Beri ulasan di Google</a></p>
+  </div></div></section>`;
 }
 
 function ctaBand() {
@@ -503,6 +514,7 @@ function build() {
       <div style="margin-top:16px">${galleryHtml(gallery, 8)}</div>
       <p style="margin-top:16px"><a class="btn btn-secondary" href="/portofolio">Lihat semua foto</a></p>
     </div></section>
+    ${reviewSection()}
     ${calculatorSection()}
     ${b2bSection()}
     <section class="section"><div class="wrap">
@@ -555,7 +567,7 @@ function build() {
     title: "Portofolio Produksi Teesprint",
     description: "Galeri foto asli kaos, polo, jersey, rompi, dan tempat produksi Teesprint di Cikampek.",
     canonical: "/portofolio",
-    body: `<section class="section"><div class="wrap"><p class="eyebrow">Portofolio</p><h1>Hasil produksi Teesprint</h1><p class="lead">Foto diambil dari pekerjaan dan tempat produksi Teesprint.</p><div style="margin-top:20px">${galleryHtml(gallery)}</div></div></section>${ctaBand()}`,
+    body: `<section class="section"><div class="wrap"><p class="eyebrow">Portofolio</p><h1>Hasil produksi Teesprint</h1><p class="lead">Foto diambil dari pekerjaan dan tempat produksi Teesprint.</p><div style="margin-top:20px">${galleryHtml(gallery)}</div></div></section>${reviewSection()}${ctaBand()}`,
   }));
   urls.push("/portofolio");
 
