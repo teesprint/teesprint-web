@@ -47,6 +47,10 @@ Tulis isi artikel di sini. Pakai `##` untuk subjudul.
 
 Usahakan foto sudah dikompres. File WebP di bawah 200 KB lebih aman untuk HP.
 
+## Cara memperbarui ulasan Google
+
+Ganti file `src/data/ulasan-google.json`. Rating, jumlah ulasan, URL tempat, dan daftar ulasan dibaca dari file itu. Jangan mengubah teks ulasan. Setelah itu jalankan `npm run build`.
+
 ## Cara mengubah harga
 
 Semua harga publik dan kalkulator membaca satu file: `src/data/pricelist.json`.
